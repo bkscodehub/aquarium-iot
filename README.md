@@ -6,6 +6,13 @@ A modular, open-source IoT platform for automating and monitoring aquariums usin
 > This project and the associated subprojects are actively being developed. Features, structure, and code may change frequently. Feedback and contributions are welcome!
 
 ---
+## Hardware Design & Schematic
+
+- [Circuit Explanation & Component Guide](docs/hardware-design.md) — End-to-end explanation of power regulation, protection diodes, NPN driver stage, relay switching, and every component on the 7×9 cm perfboard.
+- [Circuit Schematic (SVG)](docs/circuit-diagram.svg)
+
+---
+
 ## 🚀 Flashing the Firmware to ESP8266
 
 To flash the compiled firmware to your ESP8266 (ESP-12F) using esptool, follow the steps below:
